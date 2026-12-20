@@ -3,7 +3,7 @@
    ========================================================= */
 
 // Your Gmail address where users send their completed-task screenshot
-const REWARD_GMAIL = "Dmgamer03052008@gmail.com";
+const REWARD_GMAIL = "solvdox01@gmail.com";
 
 // List of 10 Tasks
 const TASKS = [
