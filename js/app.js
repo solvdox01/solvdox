@@ -9,17 +9,17 @@ const REWARD_GMAIL = "solvdox01@gmail.com";
 const TASKS = [
   {
     id: 1,
-    title: "Explore PollPe App (App Task #1)",
-    desc: "Click the link to visit PollPe and complete your 1st app task.",
+    title: "Download the app (App Task #1)",
+    desc: "Click the link and download the app and open the app login to a new account and paste the referral code 893IHSA3 complete your 1st app task.",
     type: "link",
-    url: "https://pollpe.app/r/SANJAY317",
+    url: "https://play.google.com/store/apps/details?id=com.diamondwalafireffmaxredeemcode",
     buttonText: "Open App Link ↗",
     featured: true
   },
   {
     id: 2,
     title: "Explore CashPanda App (App Task #2)",
-    desc: "Click the link to open CashPanda on Google Play and complete your 2nd app task.",
+    desc: "Click the link to open CashPanda on Google Play and download the app and login to a new account complete your 2nd app task.",
     type: "link",
     url: "https://play.google.com/store/apps/details?id=com.rayole.cashpanda2&referrer=h09RhY",
     buttonText: "Open App Link ↗",
@@ -28,7 +28,7 @@ const TASKS = [
   {
     id: 3,
     title: "Explore ProRewards App (App Task #3)",
-    desc: "Click the link to open ProRewards on Google Play and complete your 3rd app task.",
+    desc: "Click the link to open ProRewards on Google Play and download the app and register to a new account complete your 3rd app task.",
     type: "link",
     url: "https://play.google.com/store/apps/details?id=io.prorewards.twa&pcampaignid=web_share",
     buttonText: "Open App Link ↗",
@@ -37,7 +37,7 @@ const TASKS = [
   {
     id: 4,
     title: "Explore mRewards App (App Task #4)",
-    desc: "Click the link to open mRewards and complete your 4th app task.",
+    desc: "Click the link to open mRewards and register to a new account complete your 4th app task.",
     type: "link",
     url: "https://mrewards.app/?uid=Wb1XzWb2My",
     buttonText: "Open App Link ↗",
@@ -81,15 +81,23 @@ const TASKS = [
   },
   {
     id: 9,
-    title: "Confirm Fair-Play Policy",
-    desc: "Agree to one free redeem code per completed 10-task run.",
-    type: "instant"
+    title: "Explore the Salt Mango app (Task #9)",
+    desc: "Click the link Open Google Play and download the app and register to a new account.",
+    type: "link",
+     url: "https://apiv2.saltmangoquiz.com/api/referral/LgvYQ",
+     buttonText: "Open App Link ↗",
+     featured: true
   },
   {
     id: 10,
-    title: "Final Vault Unlock Check",
-    desc: "Verify all previous steps and prepare your Gmail reward claim.",
-    type: "instant"
+    title: "Explore the Cash Mafia app (Task #10)",
+    desc: "Click the link Open Google Play and download the app and register to a new account.",
+    type: "link",
+     url: "https://play.google.com/store/apps/details?id=com.rayole.cashmafia2&referrer=AJ2bV7",
+     buttonText: "Open App Link ↗",
+     featured: true
+   
+
   }
 ];
 
