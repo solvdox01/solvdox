@@ -134,8 +134,9 @@ const platformSelect = document.getElementById("platformSelect");
 const composeGmailLink = document.getElementById("composeGmailLink");
 const copyFeedback = document.getElementById("copyFeedback");
 
-supportGmailText.textContent = REWARD_GMAIL;
-inlineGmailRef.textContent = REWARD_GMAIL;
+if (supportGmailText) supportGmailText.textContent = REWARD_GMAIL;
+if (inlineGmailRef) inlineGmailRef.textContent = REWARD_GMAIL;
+
 
 function updateGmailComposeUrl() {
   const platform = platformSelect.value;
@@ -273,29 +274,40 @@ function openRewardModal() {
   copyFeedback.textContent = "";
   rewardModal.classList.remove("hidden");
 }
+if (claimRewardBtn) {
+  claimRewardBtn.addEventListener("click", openRewardModal);
+}
+if (closeModalBtn && rewardModal) {
+  closeModalBtn.addEventListener("click", () => rewardModal.classList.add("hidden"));
+}
+if (platformSelect) {
+  platformSelect.addEventListener("change", () => {
+    updateGmailComposeUrl();
+    if (copyFeedback) copyFeedback.textContent = "";
+  });
+}
+if (copyGmailBtn) {
+  copyGmailBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(REWARD_GMAIL);
+      if (copyFeedback) copyFeedback.textContent = `✓ Copied ${REWARD_GMAIL} to clipboard!`;
+    } catch {
+      if (copyFeedback) copyFeedback.textContent = `Send your screenshot to ${REWARD_GMAIL}`;
+    }
+  });
+}
 
-claimRewardBtn.addEventListener("click", openRewardModal);
-closeModalBtn.addEventListener("click", () => rewardModal.classList.add("hidden"));
-platformSelect.addEventListener("change", () => {
-  updateGmailComposeUrl();
-  copyFeedback.textContent = "";
-});
 
-copyGmailBtn.addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText(REWARD_GMAIL);
-    copyFeedback.textContent = `✓ Copied ${REWARD_GMAIL} to clipboard!`;
-  } catch {
-    copyFeedback.textContent = `Send your screenshot to ${REWARD_GMAIL}`;
-  }
-});
 
-resetTasksBtn.addEventListener("click", () => {
-  completedIds = [];
-  localStorage.removeItem("solvdox_completed");
-  updateProgressUI();
-  renderTasks();
-});
+if (resetTasksBtn) {
+  resetTasksBtn.addEventListener("click", () => {
+    completedIds = [];
+    localStorage.removeItem("solvdox_completed");
+    updateProgressUI();
+    renderTasks();
+  });
+}
+
 
 updateProgressUI();
 renderTasks();
